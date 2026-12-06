@@ -1,0 +1,20 @@
+# Secretos y credenciales
+*.env
+*.key
+*.pem
+*.p12
+*.db
+*.sqlite
+*.sqlite3
+
+# Datos privados (nunca en este repo)
+99-Privado/
+
+# Entorno local
+.obsidian/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Desktop.ini
